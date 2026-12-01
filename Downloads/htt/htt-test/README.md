@@ -8,7 +8,7 @@ A responsive, editorial-style website with inline CSS and JavaScript and an embe
 3. Install dependencies with `npm install`.
 4. Run the site and function locally with `npx netlify-cli dev`.
 
-For deployment, set the same three environment variables in the Netlify site's environment-variable settings. Set the Netlify base directory to this project folder so it loads `netlify.toml`.
+The repository-root `netlify.toml` sets Netlify's base directory to `Downloads/htt/htt-test`; the project's `netlify.toml` configures the static site and function. For deployment, set the same three environment variables in the Netlify site's environment-variable settings.
 
 ## Included interactions
 - Responsive sticky navigation and mobile slide-over menu
