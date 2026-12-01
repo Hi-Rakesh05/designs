@@ -1,0 +1,12 @@
+{
+  "name": "htt-interior-design",
+  "private": true,
+  "version": "1.0.0",
+  "description": "HTT interior design website and Netlify contact function",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.2"
+  }
+}
